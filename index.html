@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The Well Edit shares thoughtful, evidence-aware reads on beauty, food, and everyday wellness products.">
-  <title>The Well Edit | Beauty, food &amp; wellness</title>
+  <meta name="description" content="Health 360 Girls explores food, makeup, and everyday wellness with curious, balanced product notes and helpful resources.">
+  <title>Health 360 Girls | Food, makeup &amp; wellness</title>
   <style>
     :root {
       --ink: #25352d;
@@ -32,7 +32,7 @@
     .top-note { background: var(--green-dark); color: white; text-align: center; padding: 8px 16px; font-size: .82rem; letter-spacing: .04em; }
     header { background: var(--cream); border-bottom: 1px solid var(--line); }
     .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { text-decoration: none; font-family: Georgia, serif; font-weight: 700; font-size: 1.7rem; letter-spacing: -.04em; }
+    .brand { text-decoration: none; font-family: Georgia, serif; font-weight: 700; font-size: 1.55rem; letter-spacing: -.04em; }
     .brand span { color: #b27069; }
     nav { display: flex; flex-wrap: wrap; gap: 28px; }
     nav a { text-decoration: none; color: var(--muted); font-size: .94rem; }
@@ -54,14 +54,20 @@
     .section-heading p { max-width: 470px; color: var(--muted); margin: 0; }
     .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .card { background: var(--white); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); }
-    .card-art { height: 185px; display: grid; place-items: center; font-size: 3.3rem; }
+    .card-art { height: 150px; display: grid; place-items: center; font-size: 3.3rem; }
     .card-art.beauty { background: #f2e3e0; }
     .card-art.food { background: #e8edda; }
     .card-art.wellness { background: #e2e9e9; }
     .card-body { padding: 22px; }
     .tag { color: #8b5a54; text-transform: uppercase; letter-spacing: .12em; font-size: .7rem; font-weight: 750; }
-    .card h3 { font-size: 1.45rem; margin: 9px 0; }
+    .card h3 { font-size: 1.35rem; margin: 9px 0; }
     .card p { color: var(--muted); margin: 0; font-size: .95rem; }
+    .card .check { display: inline-block; margin-top: 15px; color: var(--green); font-size: .9rem; font-weight: 700; text-underline-offset: 3px; }
+    .note { margin: 22px 0 0; padding: 16px 18px; border-left: 4px solid #b27069; background: #fff; color: var(--muted); font-size: .92rem; }
+    .resource { background: var(--sage); }
+    .resource-inner { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 30px; }
+    .resource h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin: 8px 0 12px; }
+    .resource p { color: var(--muted); max-width: 700px; margin: 0; }
     .approach { background: #fff; }
     .approach-grid { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 64px; }
     .approach h2 { font-size: clamp(2.2rem, 4vw, 3.4rem); margin: 10px 0 18px; }
@@ -77,12 +83,12 @@
     .footer-inner { display: flex; justify-content: space-between; gap: 24px; align-items: center; }
     footer p { margin: 0; color: #d3dfd6; font-size: .88rem; }
     footer a { color: white; }
-    .disclaimer { font-size: .78rem !important; max-width: 600px; margin-top: 12px !important; }
+    .disclaimer { font-size: .78rem !important; max-width: 650px; margin-top: 12px !important; }
     @media (max-width: 760px) {
       .nav { padding: 16px 0; align-items: flex-start; flex-direction: column; gap: 12px; }
       nav { gap: 16px; }
       .hero { padding: 54px 0; }
-      .hero-inner, .approach-grid { grid-template-columns: 1fr; gap: 32px; }
+      .hero-inner, .approach-grid, .resource-inner { grid-template-columns: 1fr; gap: 32px; }
       .hero-art { min-height: 230px; }
       .hero-art::before { font-size: 7rem; }
       section { padding: 54px 0; }
@@ -94,14 +100,15 @@
   </style>
 </head>
 <body>
-  <div class="top-note">A thoughtful edit of what we put on, eat, and bring into our routines</div>
+  <div class="top-note">Curious about what goes on, in, and around us? Let’s look a little closer.</div>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="The Well Edit home">the well<span>edit</span></a>
+      <a class="brand" href="#home" aria-label="Health 360 Girls home">Health 360 <span>Girls</span></a>
       <nav aria-label="Main navigation">
-        <a href="#beauty">Beauty</a>
         <a href="#food">Food</a>
+        <a href="#makeup">Makeup</a>
         <a href="#wellness">Wellness</a>
+        <a href="#yuka">Yuka resource</a>
         <a href="#approach">Our approach</a>
       </nav>
     </div>
@@ -112,36 +119,90 @@
       <div class="wrap hero-inner">
         <div>
           <div class="eyebrow">A little more informed, a little less overwhelmed</div>
-          <h1>Feel good about what you choose.</h1>
-          <p>Beauty, food, and wellness products can be confusing. We make room for curious, balanced conversations that help you look closer and decide what feels right for you.</p>
-          <a class="button" href="#latest">Explore the categories</a>
+          <h1>Health 360 Girls</h1>
+          <p>Food, makeup, and wellness products can be confusing. We’re building a friendly space to explore everyday items, read labels, and make choices that feel right for you—without the fearmongering.</p>
+          <a class="button" href="#items">Explore starter items</a>
         </div>
         <div class="hero-art" role="img" aria-label="Decorative flower illustration">
-          <span class="art-label">your guide to the everyday edit</span>
+          <span class="art-label">curious choices, your way</span>
         </div>
       </div>
     </section>
 
-    <section id="latest">
+    <section id="items">
       <div class="wrap">
         <div class="section-heading">
-          <div><div class="eyebrow">Browse the blog</div><h2>Start with what matters to you.</h2></div>
-          <p>Explore product conversations and practical guides. New posts will be added here as the blog grows.</p>
+          <div><div class="eyebrow">Food &amp; beauty shelf</div><h2>Everyday items to explore.</h2></div>
+          <p>Here are a few starter products for label-reading practice. We haven’t assigned scores or made product-safety claims—check the package in your own region.</p>
         </div>
         <div class="cards">
-          <article class="card" id="beauty">
-            <div class="card-art beauty" aria-hidden="true">✿</div>
-            <div class="card-body"><div class="tag">Beauty</div><h3>Makeup &amp; skincare</h3><p>Ingredient explainers, product-label basics, and thoughtful beauty reviews—without the fearmongering.</p></div>
-          </article>
           <article class="card" id="food">
-            <div class="card-art food" aria-hidden="true">🍓</div>
-            <div class="card-body"><div class="tag">Food</div><h3>Food &amp; snacks</h3><p>A closer look at food claims, labels, and everyday choices, with balance and context.</p></div>
+            <div class="card-art food" aria-hidden="true">🥣</div>
+            <div class="card-body">
+              <div class="tag">Food · breakfast</div>
+              <h3>Cheerios Original</h3>
+              <p>Look at the ingredient list, serving size, and nutrition panel. Compare the package you have, since recipes and labels can change.</p>
+              <a class="check" href="https://yuka.io/en/" target="_blank" rel="noopener noreferrer">Look it up with Yuka ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-art food" aria-hidden="true">🍫</div>
+            <div class="card-body">
+              <div class="tag">Food · snack</div>
+              <h3>KIND Dark Chocolate Nuts &amp; Sea Salt</h3>
+              <p>Try comparing serving size, added sugars, and allergen information with another snack you enjoy.</p>
+              <a class="check" href="https://yuka.io/en/" target="_blank" rel="noopener noreferrer">Look it up with Yuka ↗</a>
+            </div>
+          </article>
+          <article class="card" id="makeup">
+            <div class="card-art beauty" aria-hidden="true">💄</div>
+            <div class="card-body">
+              <div class="tag">Makeup · complexion</div>
+              <h3>e.l.f. Halo Glow Liquid Filter</h3>
+              <p>Check the ingredient list on your exact shade and package, plus any personal sensitivities. Formulas can vary and change.</p>
+              <a class="check" href="https://yuka.io/en/" target="_blank" rel="noopener noreferrer">Check ingredients with Yuka ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-art beauty" aria-hidden="true">🪞</div>
+            <div class="card-body">
+              <div class="tag">Makeup · mascara</div>
+              <h3>Maybelline Great Lash Mascara</h3>
+              <p>Use the ingredient list on the product you own, and consider your own preferences around fragrance and eye-area products.</p>
+              <a class="check" href="https://yuka.io/en/" target="_blank" rel="noopener noreferrer">Check ingredients with Yuka ↗</a>
+            </div>
           </article>
           <article class="card" id="wellness">
-            <div class="card-art wellness" aria-hidden="true">☼</div>
-            <div class="card-body"><div class="tag">Wellness</div><h3>Everyday wellness</h3><p>Clear, grounded reads on the products and trends that show up in our routines.</p></div>
+            <div class="card-art wellness" aria-hidden="true">🧴</div>
+            <div class="card-body">
+              <div class="tag">Wellness · skincare</div>
+              <h3>Daily moisturizer of your choice</h3>
+              <p>Compare directions, ingredients, and how a product works for your own skin. A higher or lower app score isn’t a personal recommendation.</p>
+              <a class="check" href="https://yuka.io/en/" target="_blank" rel="noopener noreferrer">Explore Yuka ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-art wellness" aria-hidden="true">🔎</div>
+            <div class="card-body">
+              <div class="tag">Your turn</div>
+              <h3>Bring an item you already use</h3>
+              <p>Scan a barcode or search a product, then compare the app’s information with the label and other trustworthy sources.</p>
+              <a class="check" href="https://yuka.io/en/" target="_blank" rel="noopener noreferrer">Visit Yuka ↗</a>
+            </div>
           </article>
         </div>
+        <p class="note"><strong>About these examples:</strong> These are starting points for learning, not endorsements, tested reviews, or Yuka scores. Product formulas and available information may differ by country and change over time.</p>
+      </div>
+    </section>
+
+    <section class="resource" id="yuka">
+      <div class="wrap resource-inner">
+        <div>
+          <div class="eyebrow">A tool, not the whole story</div>
+          <h2>Use Yuka as one resource.</h2>
+          <p>Yuka lets people scan food and personal-care product barcodes and view its assessments. Treat an app result as a starting point: check the current package, understand the scoring method, and consult other reliable sources. The rating is Yuka’s assessment, not medical advice or ours.</p>
+        </div>
+        <a class="button" href="https://yuka.io/en/" target="_blank" rel="noopener noreferrer">Visit Yuka ↗</a>
       </div>
     </section>
 
@@ -155,24 +216,24 @@
         <ul class="principles">
           <li><strong>Evidence over hype</strong><span>We’ll link to credible sources and distinguish research from personal opinion.</span></li>
           <li><strong>Context matters</strong><span>We won’t label something harmful or safe without explaining the evidence and its limits.</span></li>
-          <li><strong>Your choice, your needs</strong><span>Reviews are information—not medical advice or a substitute for professional guidance.</span></li>
+          <li><strong>Your choice, your needs</strong><span>Product information is for learning—not medical advice or a substitute for professional guidance.</span></li>
         </ul>
       </div>
     </section>
 
     <section id="about">
       <div class="wrap about">
-        <div class="eyebrow">Welcome to the Well Edit</div>
+        <div class="eyebrow">Welcome to Health 360 Girls</div>
         <h2>A space to learn, compare, and make your own call.</h2>
-        <p>We’re building a friendly blog for girls and young women who want more thoughtful information about beauty, food, and wellness products. We believe good conversations are balanced, transparent, and kind.</p>
+        <p>We’re building a friendly resource for girls and young women who want thoughtful information about food, makeup, and wellness. Good conversations are balanced, transparent, and always leave room for your own needs.</p>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap footer-inner">
-      <div><a class="brand" href="#home">the well<span>edit</span></a><p class="disclaimer">Information on this blog is for general education only and is not medical advice. Product formulas and guidance can change; check current labels and consult a qualified professional about personal health concerns.</p></div>
-      <p>Made with care · © 2026 The Well Edit</p>
+      <div><a class="brand" href="#home">Health 360 <span>Girls</span></a><p class="disclaimer">Information on this site is for general education only and is not medical advice. Product formulas, labels, and third-party assessments may change. Always check the packaging and talk with a qualified professional about personal health concerns.</p></div>
+      <p>Made with care · © 2026 Health 360 Girls</p>
     </div>
   </footer>
 </body>
